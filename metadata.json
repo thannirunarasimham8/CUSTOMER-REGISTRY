@@ -1,0 +1,6 @@
+{
+  "name": "CareRegistry",
+  "description": "A comprehensive customer care registry platform for tracking customer interactions, profiling metrics, and analyzing team status and support history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
